@@ -1,131 +1,297 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>لینک‌های ارتباط با ما | انجمن علمی مهندسی مکانیک دانشگاه آزاد اسلامی واحد شیراز</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    body {
-      font-family: 'IRANSans', sans-serif;
-      background-color: #073D55;
-      color: #ffffff;
-      text-align: center;
-      padding: 40px 20px;
-      direction: rtl;
-    }
+    <title>لینک‌های ارتباطی | مهندسی مکانیک دانشگاه آزاد شیراز</title>
 
-    /* ناحیه لوگو */
-    .logo {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
-      margin-bottom: 20px;
-      border: 3px solid #620A09;
-      object-fit: cover;
-    }
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-    h1 {
-      font-size: 1.8rem;
-      margin-bottom: 30px;
-      color: #ffffff;
-    }
+        body {
+            font-family: 'IRANSans', Tahoma, sans-serif;
+            background-color: #073D55;
+            color: #ffffff;
+            text-align: center;
+            direction: rtl;
+            margin: 0;
+            padding: 40px 20px 20px;
+            min-height: 100vh;
+        }
 
-    .subtitle {
-  font-size: 16px;
-  font-weight: 400;
-  color: #FFFFFF;
-  opacity: 0.85;
-  margin-top: -8px;
-  margin-bottom: 40px; /* اینو زیاد کن */
-}
+        .container {
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+        }
 
-    /* باکس‌های لینک */
-    .link-button {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background-color: #ffffff;
-      color: #073D55;
-      border: 2px solid #620A09;
-      border-radius: 15px;
-      width: 260px;
-      margin: 10px auto;
-      padding: 12px 20px;
-      text-decoration: none;
-      font-weight: bold;
-      transition: 0.25s;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-    }
+        /* لوگو */
+        .logo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            border: 3px solid #620A09;
+            object-fit: cover;
+        }
 
-    .link-button:hover {
-      background-color: #620A09;
-      color: #ffffff;
-      transform: translateY(-2px);
-    }
+        /* عنوان اصلی */
+        h1 {
+            font-size: 1.8rem;
+            margin: 15px 0 20px;
+            color: #ffffff;
+        }
 
-    .link-button img {
-      width: 24px;
-      height: 24px;
-      margin-left: 10px;
-    }
+        .subtitle {
+            font-size: 16px;
+            font-weight: 400;
+            color: #ffffff;
+            opacity: 0.85;
+            margin-bottom: 35px;
+        }
 
-    footer {
-      margin-top: 40px;
-      font-size: 0.8rem;
-      color: #ddd;
-    }
-  </style>
+        /* بخش‌های دسته‌بندی */
+        .section {
+            margin-top: 30px;
+        }
+
+        .section-title {
+            font-size: 1.15rem;
+            font-weight: bold;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+
+        .section-description {
+            font-size: 13px;
+            color: #ffffff;
+            opacity: 0.75;
+            margin: 0 0 18px;
+        }
+
+        /* دکمه‌های لینک */
+        .link-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background-color: #ffffff;
+            color: #073D55;
+
+            border: 2px solid #620A09;
+            border-radius: 15px;
+
+            width: 100%;
+            max-width: 315px;
+
+            margin: 10px auto;
+            padding: 12px 20px;
+
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+
+            transition: 0.25s;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        .link-button:hover {
+            background-color: #620A09;
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        .link-button img {
+            width: 24px;
+            height: 24px;
+            margin-left: 10px;
+            object-fit: contain;
+        }
+
+        /* جداسازی بخش گروه آموزشی */
+        .academic-section {
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255,255,255,0.25);
+        }
+
+        /* پانوشت */
+        footer {
+            margin-top: 45px;
+            font-size: 0.8rem;
+            color: #ddd;
+        }
+
+        /* بهینه‌سازی نمایش در موبایل */
+        @media (max-width: 480px) {
+
+            body {
+                padding: 25px 16px 20px;
+            }
+
+            .logo {
+                width: 125px;
+                height: 125px;
+            }
+
+            h1 {
+                font-size: 1.45rem;
+            }
+
+            .subtitle {
+                font-size: 14px;
+                margin-bottom: 30px;
+            }
+
+            .section-title {
+                font-size: 1.05rem;
+            }
+
+            .link-button {
+                max-width: 100%;
+                padding: 13px 15px;
+                font-size: 15px;
+            }
+
+            footer {
+                margin-top: 35px;
+            }
+        }
+
+    </style>
 </head>
+
 <body>
 
-  <!-- 🔸 لوگو خودت رو اینجا جایگزین کن -->
-  <!-- 🔹 فایل لوگو رو توی همون پوشه با نام logo.png بذار -->
-  <img src="logo.png" alt="لوگو" class="logo">
+<div class="container">
 
-<!-- ✳️ تیتر اصلی -->
-<h1 class="main-title">انجمن علمی مهندسی مکانیک</h1>
+    <!-- لوگو -->
+    <img src="logo.png" alt="لوگوی انجمن علمی مهندسی مکانیک" class="logo">
 
-<!-- ✳️ زیرتیتر -->
-<p class="subtitle">دانشگاه آزاد اسلامی واحد شیراز</p>
+    <!-- عنوان اصلی -->
+    <h1>مهندسی مکانیک</h1>
 
-<!-- 📍 باکس آدرس -->
-<div class="address-box">
-  <p>شیراز، کیلومتر 11 جاده صدرا، پردیس دانشگاه آزاد شیراز، دانشکده مهندسی یک</p>
+    <p class="subtitle">
+        دانشگاه آزاد اسلامی واحد شیراز
+    </p>
+
+
+    <!-- بخش اول: انجمن علمی -->
+    <section class="section">
+
+        <h2 class="section-title">
+            انجمن علمی مهندسی مکانیک
+        </h2>
+
+        <p class="section-description">
+            کانال‌های ارتباطی و اطلاع‌رسانی انجمن علمی
+        </p>
+
+        <a href="https://t.me/same_shiraz_iau"
+           class="link-button"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png"
+                 alt="Telegram">
+
+            تلگرام
+        </a>
+
+
+        <a href="https://www.instagram.com/same.shiraz.iau?igsh=czRzMWsxNDByb3dq"
+           class="link-button"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"
+                 alt="Instagram">
+
+            اینستاگرام
+        </a>
+
+
+        <a href="https://ble.ir/same_iau_shz"
+           class="link-button"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <img src="Bale_logo.png" alt="Bale">
+
+            بله
+        </a>
+
+
+        <a href="https://eitaa.com/same_shiraz_iau"
+           class="link-button"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <img src="Eitaa_logo.png" alt="Eitaa">
+
+            ایتا
+        </a>
+
+
+        <a href="https://igap.net/same_shiraz_iau"
+           class="link-button"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <img src="Igap.png" alt="IGap">
+
+            آی‌گپ
+        </a>
+
+
+        <a href="https://www.linkedin.com/company/same-shiraz-iau"
+           class="link-button"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png"
+                 alt="LinkedIn">
+
+            لینکدین
+        </a>
+
+    </section>
+
+
+    <!-- بخش دوم: گروه آموزشی -->
+    <section class="section academic-section">
+
+        <h2 class="section-title">
+            گروه آموزشی مهندسی مکانیک
+        </h2>
+
+        <p class="section-description">
+            کانال رسمی اطلاع‌رسانی گروه آموزشی
+        </p>
+
+        <a href="https://ble.ir/join/DLSHNahC1D"
+           class="link-button"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <img src="Bale_logo.png" alt="Bale">
+
+            کانال گروه آموزشی در بله
+        </a>
+
+    </section>
+
+
+    <!-- پانوشت -->
+    <footer>
+        © 2025 Saman Hashemi
+    </footer>
+
 </div>
-
-  <!-- 🔸 لینک‌ها — این آدرس‌ها رو بعداً با لینک‌های واقعی جایگزین کن -->
-  <a href="https://t.me/same_shiraz_iau" class="link-button" target="_blank" rel="noopener noreferrer">
-    <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" alt="Telegram">
-    تلگرام
-  </a>
-
-  <a href="https://www.instagram.com/same.shiraz.iau?igsh=czRzMWsxNDByb3dq" class="link-button" target="_blank" rel="noopener noreferrer">
-    <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
-    اینستاگرام
-  </a>
-
-    <a href="https://ble.ir/same_iau_shz" class="link-button" target="_blank" rel="noopener noreferrer">
-    <img src="Bale_logo.png" alt="Bale">
-    بله
-  </a>
-  
-  <a href="https://eitaa.com/same_shiraz_iau" class="link-button" target="_blank" rel="noopener noreferrer">
-    <img src="Eitaa_logo.png" alt="Eitaa">
-    ایتا
-  </a>
-
-  <a href="https://igap.net/same_shiraz_iau" class="link-button" target="_blank" rel="noopener noreferrer">
-    <img src="Igap.png" alt="IGap">
-    آی‌گپ
-  </a>
-
-<a href="https://www.linkedin.com/company/same-shiraz-iau" class="link-button" target="_blank" rel="noopener noreferrer">
-  <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
-  لینکدین
-</a>
-
-  <footer>© 2025 Saman Hashemi</footer>
 
 </body>
 </html>
